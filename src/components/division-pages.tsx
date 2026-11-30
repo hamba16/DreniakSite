@@ -742,6 +742,20 @@ export async function DivisionPage({
                 </a>
               </div>
               <div className="contact-channel">
+                <span className="eyebrow">UK OFFICE</span>
+                <p>
+                  Building 2
+                  <br />
+                  Guildford Business Park
+                  <br />
+                  Guildford, Surrey
+                  <br />
+                  United Kingdom
+                  <br />
+                  GU2 8XG
+                </p>
+              </div>
+              <div className="contact-channel">
                 <span className="eyebrow">ENGINEERING / UGANDA</span>
                 <a href="tel:+256704175005">+256 704 175 005</a>
                 <a
