@@ -1,0 +1,198 @@
+DRENIAK DECODED / WEEKLY EDITION
+
+Infrastructure intelligence
+
+What a society can do with more reliable services
+
+A business can sit beside a paved road and still be unable to promise a delivery date when the route floods.
+A household can live beside a rail corridor and still face a costly journey to work. A water utility can record a
+leak repaired while customers continue to experience low pressure. Each is a case of an asset existing while
+the service people need remains unreliable or difficult to reach.
+
+Infrastructure intelligence is the ability to connect an asset’s condition and operating history to the services
+it supports, the people who depend on those services and the decisions an organisation can fund. It begins
+when an operator can answer a practical question with evidence. Which failure costs customers the most?
+Where does the next investment unlock useful capacity? Did a repair improve service for the people it was
+intended to reach?
+
+Figure 1. Dreniak’s proposed decision process. Each stage produces a record that can be checked.
+
+The question for this week
+
+If your board could fund one intervention in the next quarter, could it explain who would benefit, how
+much interruption or delay would be avoided, and how it would verify that benefit? A credible answer links
+the maintenance record to a service measure, a budget and a named decision owner.
+
+When a road closure becomes a city problem
+
+Kenya Meteorological Department identifies Mathare, Kibera and Mukuru among the Nairobi settlements
+hardest hit during the April 2024 flooding. The immediate impact included displacement. For infrastructure
+planners, the case raises a second question: what happens to access to work, healthcare and markets when
+routes near those areas become difficult to use? Measuring that effect requires records of road passability
+and journey conditions alongside flood exposure. [1]
+
+Greater Accra offers another lens. The World Bank’s January 2026 implementation report recorded Odaw
+Channel dredging at 50% completion. A delivery milestone tells a sponsor how works are progressing. To
+see what residents gain, connect drainage condition and rainfall to observed flood depths, closure duration
+and access to essential services. [6]
+
+DRENIAK LIMITED / 30 NOVEMBER 2026  1
+DRENIAK DECODED / WEEKLY EDITION
+
+Figure 2. Dakar: average peak in-vehicle time on the specified Guédiawaye–Petersen trip. Source: World Bank [2].
+
+In Dakar the World Bank recorded a fall from 95 minutes at the 2017 baseline to 45 minutes in June 2025
+for the defined peak in-vehicle trip. That observed indicator tells us about a particular trip and period. The
+next question is how much of the time gained remains once walking, waiting, transfers and fares are
+considered. [2]
+
+Who gains when a corridor works?
+
+A transport asset creates value by changing the set of places people can reach at a cost and time they can
+afford. Reliability matters to workers paid by the shift, businesses planning deliveries and people travelling
+for care. A corridor can improve average travel time while particular neighbourhoods see little
+improvement because the first or last part of the trip remains difficult.
+
+The World Bank’s Kenya Urban Mobility Improvement Project profile describes an objective of improving
+access to job opportunities along the Nairobi Central Station–Thika rail corridor. The project profile is
+evidence of that objective. The results test would compare door-to-door trips, fares, journey variability and
+reachable jobs before and after the intervention, including for people making transfers or travelling outside
+peak hours. [3]
+
+From asset condition to service exposure
+
+The US National Transportation Safety Board’s Key Bridge work shows how risk can change when the
+environment around an asset changes. Its assessment considered bridge design, pier protection and vessel
+traffic. The board also identified 68 other bridges meeting its stated criteria whose vulnerability under
+recent traffic had not been assessed. The finding identifies where to investigate. Each bridge requires its
+own analysis. [5]
+
+What the organisation records         What the decision also needs
+
+Bridge condition and inspection date  Traffic exposure, alternative routes, emergency access and users
+                                      affected by closure.
+
+Train speed and punctuality           Door-to-door time, fare, transfers and jobs or services reachable.
+
+Work orders closed on time            Changes in event recurrence, service restoration and customer
+                                      disruption.
+
+A useful portfolio review asks who loses service, what alternatives they have, and how quickly recovery can
+begin. This shifts the discussion from the cost of a component to the consequence of losing its function.
+
+DRENIAK LIMITED / 30 NOVEMBER 2026    2
+DRENIAK DECODED / WEEKLY EDITION
+
+What the numbers can prove
+
+Consider an illustrative drainage and road-access intervention that reduces annual delay from 36 to 18
+hours for 160 businesses and 1,200 households. If all users in each group experience that change, it avoids
+2,880 business delay hours and 21,600 household delay hours per year. These are separately measured
+impacts. The hours become money only after defensible values are attached to them.
+
+Illustrative input                                            Annual value
+Business continuity, 2,880 hours × USD 12                     USD 34,560
+Household continuity, 21,600 hours × USD 1.50                 USD 32,400
+Other independently verified benefits assumed in the example  USD 75,000
+Additional annual operating cost                              (USD 22,000)
+Annual net economic benefit                                   USD 119,960
+
+At USD 620,000 upfront, eight years and a 12% discount rate, the illustrative economic NPV is about
+negative USD 24,000. Exclude the USD 75,000 of other annual benefits and the NPV drops to about negative
+USD 397,000. A disciplined appraisal makes the largest benefit claims the first ones to verify.
+
+Figure 3. Illustrative economic NPV sensitivity. The USD 75,000 annual benefit assumption is held fixed throughout.
+
+Economic value to users and cash available to the operator answer different questions. The first helps
+compare public and social outcomes. The second determines whether the organisation can pay for delivery,
+maintenance and financing.
+
+Where Dreniak comes in
+
+Dreniak starts with a decision the client needs to make, such as where to renew assets, how much capacity
+can be sold or what it takes to sustain a better level of service. We connect engineering, operations and
+finance records so each proposed action has a cost, an owner and a measure of success.
+
+Client decision       Dreniak work                            Evidence of delivery
+
+Where should capital  Link condition, incident history and    A ranked investment list with evidence
+go?                   customer exposure. Compare repair,      quality, costs and the reasons for each
+                      renewal and expansion.                  priority.
+
+DRENIAK LIMITED / 30 NOVEMBER 2026  3
+DRENIAK DECODED / WEEKLY EDITION
+
+Can we serve more     Test usable capacity, demand timing,       A measured capacity statement and a
+customers?            service constraints and operating costs.   commercial model anchored to observed
+                                                                 demand.
+Did the work improve  Agree a baseline and review results after
+performance?          delivery.                                  A benefits record with service outcomes,
+                                                                 expenditure and sign-off by the
+                                                                 accountable team.
+
+Organisational growth follows when decisions can be repeated with evidence. An operator can allocate
+capital across sites, a finance team can track the benefits it funds, and sales teams can make commitments
+based on capacity that operations can reliably deliver. The organisation learns from each decision through
+the same records used to make it.
+
+A test for the next investment review
+
+Pick one service whose disruption matters to customers. Identify its most important assets and
+dependencies, the people with the fewest alternatives and the measures the organisation already trusts.
+Ask operations and finance to link one maintenance decision to a service outcome and a budget. Review
+what happened after the action and decide whether the evidence supports repeating it elsewhere.
+
+This week’s discussion
+
+Which recurring disruption is already measured well enough to change a funding decision? Which
+important disruption is still invisible because the asset register, operating records and customer evidence
+are held by different teams?
+
+Sources and further reading
+
+[1] Kenya Meteorological Department, State of the Climate in Kenya 2024
+[2] World Bank, Dakar Bus Rapid Transit Pilot Project results report, June 2025 indicator readings
+[3] World Bank, Kenya Urban Mobility Improvement Project, P176725
+[5] NTSB, Annual Report to Congress 2025, Key Bridge investigation and safety recommendations
+[6] World Bank, Greater Accra Resilient and Integrated Development Project, January 2026 implementation
+report
+
+Three readings from Dakar
+
+Figure 4. Values use three different units and are paired by indicator. Closing targets are planned values, not June 2026
+observations. Source: World Bank [2].
+
+DRENIAK LIMITED / 30 NOVEMBER 2026  4
+DRENIAK DECODED / WEEKLY EDITION
+
+The reported peak trip reached the 45-minute target level by June 2025. At the same date average weekday
+ridership was 60,000, or 60% of the closing target. Satisfaction among female public transport users stood
+at 66% against an 80% closing target. The 14-percentage-point gap is a prompt to investigate why the
+experience of some users may differ from what the headline travel-time indicator suggests. Obtain the
+survey instrument, response rates and the attributes covered before deciding whether to spend on station
+access, safety, service or information.
+
+The budget implication
+
+Maintenance and capital investment compete for the same scarce cash. In a corridor with frequent local
+flooding, a maintenance trial can establish whether cleaning or restoring specific drainage assets keeps
+routes open. Record the crew cost, repeat blockages and journey delays. If benefits persist across
+comparable storms, the evidence can justify scaling that treatment. Where residual closures persist, use the
+same event records and route model to specify which permanent works should follow.
+
+Measure during the trial            How it informs the next decision
+
+Closure hours per comparable storm  Shows whether the treatment keeps the corridor open during similar
+                                    conditions.
+
+Trips with no viable alternative    Identifies groups that remain cut off even when average travel time
+                                    improves.
+
+Recurring cost per year             Tests whether maintenance can be sustained and whether the benefit
+                                    can justify a larger programme.
+
+The accompanying Dreniak research paper documents the case comparisons, benefit calculations,
+sensitivity tests and verification methods in more detail.
+
+DRENIAK LIMITED / 30 NOVEMBER 2026  5
+

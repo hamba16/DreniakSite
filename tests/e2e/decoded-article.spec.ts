@@ -161,11 +161,11 @@ test("choice links open the correct answer on load and on hashchange", async ({
   await expect(page.locator("#if-you-chose-b")).toHaveAttribute("open", "");
 });
 
-test("Asset Management Insights features Issue 01 first and the article fits target widths", async ({
+test("Asset Management Insights retains Issue 01 and the article fits target widths", async ({
   page,
 }) => {
   await page.goto("/asset-management/insights");
-  const featuredCard = page.locator("article.insight-card").first();
+  const featuredCard = page.locator("article.insight-card").filter({ hasText: "After the connection" });
   await expect(featuredCard.getByLabel("Dreniak Decoded")).toBeVisible();
   await expect(featuredCard).toContainText("After the connection");
   await expect(featuredCard.locator("a").first()).toHaveAttribute(

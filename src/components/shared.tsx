@@ -79,6 +79,11 @@ export function Footer() {
           <Phone size={15} /> +44 7789 063938
         </a>
         <a href="tel:+256704175005">UG +256 704 175 005</a>
+        <span>
+          UK Office · Building 2, Guildford Business Park,
+          <br />
+          Guildford, Surrey, GU2 8XG
+        </span>
         <span>08:00–18:00 · East Africa Time</span>
       </div>
       <div className="footer-bottom">

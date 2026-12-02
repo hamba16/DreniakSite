@@ -1,0 +1,12 @@
+# Decoded 02 state
+- Branch: insights/decoded-02, based on the Issue 01 branch.
+- Step 1 complete: the two client PDFs and extracted text/annotation URLs are in doc/decoded-02/.
+- Existing authority: public/brand/decoded/RULES.md and Issue 01 components/styles.
+- Steps 2–5 implemented: weekly article, research paper, eight shared charts, listings, metadata, sitemap and signup attribution.
+- Six source references are linked from the extracted PDF annotations.
+- Editorial decision block is removable with one flag; client approval remains pending.
+- Hero, thumbnail and Open Graph images exist; no dependencies were added.
+- Buttondown copy is blocked: the supplied brief ends at a placeholder for its missing email body.
+- Official Buttondown docs confirm POST /emails and Markdown body handling; no draft was pushed.
+- No production deployment, merge or push authorised.
+- Validation and commit pending.

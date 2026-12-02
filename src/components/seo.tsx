@@ -29,6 +29,14 @@ export function SiteStructuredData() {
               "Dreniak brings engineering and asset management together to engineer the longevity of civilisation.",
             email: "mailto:info@dreniak.com",
             telephone: "+44 7789 063938",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "Building 2, Guildford Business Park",
+              addressLocality: "Guildford",
+              addressRegion: "Surrey",
+              postalCode: "GU2 8XG",
+              addressCountry: "GB",
+            },
             sameAs: socialLinks.map((link) => link.href),
             knowsAbout: [
               "Infrastructure engineering",

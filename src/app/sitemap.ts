@@ -19,6 +19,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/careers",
     "/asset-management/assessment",
     "/asset-management/insights/after-the-connection-africa-electricity",
+    "/asset-management/insights/infrastructure-intelligence-reliable-services",
     ...projects.map(project => `/asset-management/projects/${project.slug}`),
     ...divisions.flatMap((d) => [
       `/${d}`,

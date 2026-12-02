@@ -787,6 +787,9 @@ em {
   align-items: center;
   gap: 10px;
 }
+.footer-contact > span {
+  line-height: 1.6;
+}
 .footer-bottom {
   display: flex;
   align-items: center;

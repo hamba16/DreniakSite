@@ -15,7 +15,11 @@ export const newsletterSchema = z.object({
   email: emailSchema,
   consent: z.literal(true),
   source: z
-    .enum(["dreniak-website", "insights-after-the-connection"])
+    .enum([
+      "dreniak-website",
+      "insights-after-the-connection",
+      "insights-infrastructure-intelligence",
+    ])
     .default("dreniak-website"),
   website: z.string().max(500).default(""),
 });

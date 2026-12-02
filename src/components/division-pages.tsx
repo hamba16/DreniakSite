@@ -32,6 +32,7 @@ import {
 import { PageIntro, Standards, CTA, Sectors, ProjectApproach } from "./shared";
 import { EnquiryForm, Newsletter } from "./forms";
 import { DecodedInsightCard } from "./decoded-article";
+import { Decoded02Card } from "./decoded-02-article";
 import { ConvergenceDiagram } from "./convergence-diagram";
 import {
   type Division,
@@ -635,6 +636,7 @@ export async function DivisionPage({
               </span>
             ))}
           </div>
+          <Decoded02Card />
           {division === "asset-management" && <DecodedInsightCard />}
           {databaseInsights.length ? (
             databaseInsights.map((item) => (
@@ -740,6 +742,20 @@ export async function DivisionPage({
                 >
                   Start a WhatsApp conversation <ArrowUpRight size={15} />
                 </a>
+              </div>
+              <div className="contact-channel">
+                <span className="eyebrow">UK OFFICE</span>
+                <p>
+                  Building 2
+                  <br />
+                  Guildford Business Park
+                  <br />
+                  Guildford, Surrey
+                  <br />
+                  United Kingdom
+                  <br />
+                  GU2 8XG
+                </p>
               </div>
               <div className="contact-channel">
                 <span className="eyebrow">ENGINEERING / UGANDA</span>

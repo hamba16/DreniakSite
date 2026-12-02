@@ -1,0 +1,465 @@
+DRENIAK DECODED / RESEARCH PAPER
+
+Infrastructure intelligence and
+growth
+
+A decision framework for service reliability, access and investment
+
+Research paper | Dreniak Limited | 30 November 2026
+
+Abstract
+
+Infrastructure intelligence links physical assets, operating events, service outcomes and capital decisions in
+a form that can be tested. This paper examines urban flood disruption in Kenya and Ghana, corridor
+accessibility in Kenya and Senegal, regulated water leakage in England and bridge vulnerability in the United
+States. The cases show why asset quantities and sector averages need to be interpreted alongside actual
+exposure, service alternatives and the organisation’s ability to respond. A worked transport reliability
+example distinguishes economic value from operator cash and shows how an apparently attractive
+intervention changes under different evidence assumptions.
+
+Findings for decision-makers
+
+Decision            Evidence required                         Institutional result
+Protect continuity
+                    Link interruption location, duration and  Target maintenance at the largest service
+Expand or improve   cause to people and critical users.       consequences.
+capacity
+Decide whether to   Measure usable capacity, unmet demand Match investment to demand and protect
+replicate           and constraints outside the asset boundary. operating cash.
+
+                    Compare observed outcomes with an         Use results from one project to improve
+                    agreed baseline and record costs and      subsequent allocations.
+                    uncertainties.
+
+Scope and method
+
+This is a comparative desk study using regulator, operator, development-finance and investigation
+publications available for this edition. Each case is interpreted within its reporting boundaries. The cross-
+country examples illustrate decisions and measurement methods, while project performance and causal
+impacts require more granular evidence. The numerical model is an original illustration with explicit
+assumptions and can be reproduced from the calculations in this paper.
+
+1 | What intelligence adds to asset
+information
+
+An inventory answers what the organisation owns and where it is. Condition records describe current
+physical state. Operating records explain how the asset behaves under load. Infrastructure intelligence links
+these records to a service geography, dependencies and decisions. This makes it possible to ask whether
+
+DRENIAK LIMITED / 30 NOVEMBER 2026     1
+DRENIAK DECODED / RESEARCH PAPER
+
+reducing failure on one component would materially improve the service or whether a dependency
+elsewhere would still constrain it.
+
+Figure 1. Dreniak decision process and feedback from observed performance.
+
+Record                 Minimum fields                                       Decision use
+
+Asset and dependency Stable ID, location, owner, condition,                 Identify redundancy and assets that can
+                                parent and dependent systems.               interrupt several services.
+
+Event and restoration  Start, end, cause confidence, affected               Rank repeated disruption and identify
+                       boundary, actions and restoration time.              avoidable delay.
+
+Service and access     Affected users, observed demand,                     Identify exposure hidden by system
+                       alternatives, critical sites and geography.          averages.
+
+Spend and decision     Options, cost, owner, intervention date,             Trace whether a funded action led to a
+                       baseline and verification method.                    measurable change.
+
+Link records through stable asset and event identifiers. Keep timestamps, source provenance and changes
+to definitions. Validate completeness before ranking assets. A site with modest recorded failure may simply
+have an underreported problem. Sample field records against system logs and retain confidence ratings for
+provisional estimates.
+
+2 | People, distribution and economic growth
+
+The economic effects of infrastructure reach beyond the organisation that operates it. A missed delivery
+can reduce a business’s margin and trigger spoilage or expensive substitute transport. A long or uncertain
+commute reduces the set of jobs a worker can realistically accept. A water outage shifts time and expense
+to households that may lack storage or another source. These effects depend on alternatives and timing as
+well as the duration of the disruption.
+
+Measure the distribution of service outcomes
+
+Report both average performance and how it varies by area and user group. A useful minimum includes the
+median, a high-delay or low-reliability percentile, and performance at critical sites. Compare households
+and enterprises separately. Use service-area data and representative sampling so less visible users can be
+included without publishing personally identifiable records.
+
+Level               Potential mechanism                             Example outcome measure
+Households
+                    Less time buying substitutes or rearranging     Interruption hours, time spent obtaining
+                    work and care.                                  alternatives, spending on backup.
+
+DRENIAK LIMITED / 30 NOVEMBER 2026     2
+DRENIAK DECODED / RESEARCH PAPER
+
+Enterprise  Fewer cancelled orders and missed            Cancelled orders, downtime, unit cost and sales
+Society     production shifts.                           retained.
+Economy
+            Greater accessibility for places and people  Jobs or essential services reachable by travel
+            with fewer substitutes.                      time and fare.
+
+            More reliable services can reduce the cost   Capacity actually used, business activity and
+            and risk of investment.                      private investment over time.
+
+Define the unit before comparing
+
+Customer interruption hours equal the sum of interruption duration × distinct customers affected for each
+properly de-duplicated event. A customer-weighted annual duration divides those hours by the number of
+customers served. In a transport study, count jobs reachable within a time and fare threshold using a
+consistent schedule and route network. Test how the result changes if first-mile walking, waiting or transfer
+time is included.
+
+Economic growth effects have several causes. Use a realistic comparison area or an interrupted time-series
+when the evidence supports it. Track simultaneous changes in prices, employment, demand and network
+coverage before attributing trends to an intervention.
+
+3 | Flood disruption across urban networks
+
+Kenya Meteorological Department reports that heavier-than-usual long rains in 2024 caused severe
+flooding and that Mathare, Kibera and Mukuru were among the hardest-hit Nairobi settlements. A regional
+rainfall alert can direct preparedness. To decide which culvert, road link or drainage outfall should receive
+investment, the city also needs geocoded closure records, observed water levels and a map showing what
+users can still reach when a link fails. [1]
+
+Greater Accra shows the distinction between the work delivered and the outcome to verify. The World
+Bank’s January 2026 implementation report recorded Odaw Channel dredging at 50%. Record that as a
+delivery milestone. Evaluate the service outcome through comparable rainfall events, changes in channel
+obstruction, downstream effects, road closures and residential exposure. That evidence can guide whether
+to repeat, modify or supplement an intervention. [6]
+
+Figure 2. Dakar: peak in-vehicle time for the Guédiawaye–Petersen trip. Source: World Bank [2].
+
+Dakar’s reporting illustrates a measured transport outcome. The World Bank results report shows 95
+minutes at baseline and 45 minutes by June 2025 on the defined peak in-vehicle trip. The same report
+records average weekday BRT ridership of 60,000 in June 2025. These are distinct indicators. The observed
+
+DRENIAK LIMITED / 30 NOVEMBER 2026  3
+DRENIAK DECODED / RESEARCH PAPER
+
+travel-time change describes a particular trip. Ridership counts measure usage. Assessing the benefit across
+a city calls for transfer, fare, walking and travel-time variability evidence. [2]
+
+4 | Roads, rail, water and changing exposure
+
+Kenya’s Nairobi–Thika corridor project profile explicitly connects mobility and access to jobs. A baseline
+should record door-to-door journeys, including walking, waiting, transfers and fares. Construct an
+accessibility measure by counting jobs reachable under the same time-and-cost limits for comparable
+periods and groups. If a corridor-level benefit fails to appear in selected neighbourhoods, isolate whether
+the constraint sits at the station access, service frequency, fare or transfer. [3]
+
+Figure 3. Selected company values and the reported national average in the Environment Agency’s 2025–26 water resources
+analysis [4].
+
+Water leakage as a share of distribution input provides a useful sector measure, while decisions on water
+mains need district flow, pressure and repeat incident evidence. A high reported percentage warrants
+diagnosis. Prioritising works requires estimating how much leakage can actually be reduced, whether
+capacity is released in a constrained area, and what it costs to detect, repair and sustain that result.
+Company percentages depend on system boundaries and distribution inputs. [4]
+
+The NTSB’s Key Bridge assessment combined bridge geometry and protection with vessel and waterway
+characteristics. Its separate identification of 68 bridges meeting specified criteria with unassessed
+vulnerability under recent traffic shows the importance of refreshing exposure assumptions over an asset’s
+life. A comparable maintenance system should reopen a risk assessment when demand, operating
+environment or dependencies change materially. [5]
+
+5 | A reproducible investment calculation
+
+Assume a drainage and road-access project costs USD 620,000 today. Over eight years it is expected to
+reduce annual travel delay by 18 hours for 160 businesses and 1,200 households. Values of USD 12 and USD
+1.50 per user-hour are illustrative. The example assumes a further USD 75,000 per year of separable net
+benefits before the stated additional operating cost. That item is held as a high-priority verification
+requirement.
+
+Input or calculation                   Annual value
+Business hours avoided = 18 × 160      2,880 business-hours
+
+DRENIAK LIMITED / 30 NOVEMBER 2026  4
+DRENIAK DECODED / RESEARCH PAPER
+
+Household hours avoided = 18 × 1,200                 21,600 household-hours
+
+User benefit = 2,880 × 12 + 21,600 × 1.50            USD 66,960
+
+Other benefit assumption                             USD 75,000
+
+Additional operating cost                            USD 22,000
+
+Net economic benefit = 66,960 + 75,000 − 22,000      USD 119,960
+
+With eight year-end periods at 12%, the present-value annuity factor is 4.9676. Economic NPV = −620,000 +
+119,960 × 4.9676 = −USD 24,082. At the same discount rate, break-even annual net economic benefit is USD
+124,808. No residual value or growth is assumed.
+
+Value business hours using measured cash or welfare loss that is relevant to the case. Adjust for output that
+can be recovered later, spare capacity and substitute service. Use an evidence-based household valuation
+instead of treating the illustrative price as a procurement benchmark. Subtract additional operating costs
+and check ownership of any benefit claimed before assigning it to the operator’s cash flow.
+
+Financial and economic appraisals
+
+The economic model compares resource costs with benefits to users and the system. For the operator,
+build a separate financial model using collections, verified operating savings, operating payments and
+capital cash draws. Test working capital, debt service and reserve needs. A concession or public project can
+have a strong social case and still require a funding mechanism.
+
+6 | Sensitivity and verification
+
+Figure 4. Economic NPV sensitivity to delay hours avoided. Other illustrative inputs are held fixed.
+
+What changes the decision?
+
+Sensitivity                         Economic NPV     Implication
+12 hours avoided                    −USD 134,960
+18 hours avoided                    −USD 24,082      Evidence needed on delivered, persistent travel-
+24 hours avoided                    +USD 86,796      time improvements.
+
+                                                     Evidence needed on delivered, persistent travel-
+                                                     time improvements.
+
+                                                     Evidence needed on delivered, persistent travel-
+                                                     time improvements.
+
+DRENIAK LIMITED / 30 NOVEMBER 2026                5
+DRENIAK DECODED / RESEARCH PAPER
+
+18 hours, exclude other benefits −USD 396,655     Verify the USD 75,000 separately and avoid
+                                                  overlapping benefits.
+
+At the stated cost and other benefits, the break-even reduction is 19.30 hours per affected user annually. If
+actual users experience different reductions, replace the uniform estimate with event-by-event duration
+and affected counts. An illustrative result close to zero calls for testing cheaper alternatives, verifying the
+largest benefit and checking adverse scenarios before capital commitment.
+
+Design the verification before delivery
+
+Record baseline period and affected boundary, preserving incident and customer definitions. Compare pre-
+and post-intervention events over similar seasons and load conditions. Use a comparable untreated
+corridor where the comparison is credible. Document changes to other works and traffic patterns, and
+reconcile claimed cost savings to purchase records and received payments. Record results at an early
+operational review and again after a representative season.
+
+7 | How Dreniak would deliver the work
+
+Dreniak begins with a decision to be made and a service outcome that can be observed. A sound
+engagement identifies the limits of the client’s current data, the people exposed to service failure and the
+alternative actions available within the budget. A proof of concept should run on a live asset group before it
+becomes an organisation-wide system.
+
+Service                             Deliverable and proof
+Asset Intelligence & Strategy
+Lifecycle Engineering               A verified register and criticality assessment. Trace priority assets to
+Capital Planning & Investment       inspections, failures, service areas and owners.
+Digital Asset Management
+Risk & Resilience                   Options for maintenance, repair and renewal. Check condition evidence,
+Infrastructure & Economic Strategy  performance requirements and commissioning records.
+
+                                    A staged programme with sensitivity, cash-flow and economic tests.
+                                    Reconcile cost and cash assumptions with finance.
+
+                                    GIS, asset and event records joined through stable IDs. Audit a sample from
+                                    dashboard through work order to source record.
+
+                                    Dependency map and response plan. Test restoration, backup and
+                                    escalation through controlled exercises.
+
+                                    Service access, customer and growth analysis. Validate target demand and
+                                    outcomes with operating evidence.
+
+8 | Cross-case evidence audit
+
+The strongest inference available differs by case. Dakar publishes realised indicator readings for a defined
+trip and documented ridership. Nairobi’s climate evidence identifies affected settlements and the mobility
+project sets objectives. Accra’s dredging figure tells the sponsor where construction stands. English leakage
+reporting measures a system output. A decision-maker should never pool these observations as though
+they were estimates of the same treatment effect.
+
+DRENIAK LIMITED / 30 NOVEMBER 2026             6
+DRENIAK DECODED / RESEARCH PAPER
+
+Figure 5. Dakar results and closing targets by indicator. Scale units are shown per indicator. Source: World Bank [2].
+
+Published comparison   Calculation       What the number supports Next evidence
+Dakar in-vehicle time
+                       95 → 45 min;      A change on the defined peak Door-to-door times and a
+Dakar weekday rides    −52.6%
+                                         trip.                          comparison route.
+Dakar female
+satisfaction           55k → 60k; +9.1%  Growth between Dec 2024        Seasonality, unique users and
+Accra dredging                           and Jun 2025 readings.         transfer records.
+
+England leakage        66% vs 80%; −14 pp Gap to closing target at Jun  Survey frame, margins of error
+                                                   2025.                and reasons.
+
+                       50% complete      Reported physical progress as Comparable-event depths,
+
+                                         at Jan 2026.                   closure hours and assets
+
+                                                                        exposed.
+
+                       22.4% vs 18.6%;   Thames Water vs reported       Pressures, district balances,
+                       +3.8 pp           national average.              leakage volume and costs.
+
+In Dakar the 50-minute difference is 50 ÷ 95 = 52.6% of baseline in-vehicle time. It should not be multiplied
+by total weekday boardings to estimate commuter welfare. The boardings span trips of different lengths,
+may include transfers and need not follow the measured segment. Estimate the benefit from origin–
+destination records and changes by time band. Multiply trips by the time saved in each comparable origin–
+destination cell, then apply validated time values by group. [2]
+
+Across the water observations, a 3.8-point difference on 100 million litres per day would correspond to 3.8
+million litres per day if both systems had the same input and classification. That arithmetic is a teaching
+example. It is not the leakage that a specific company can recover. District minimum night flow, pressure,
+customer demand and meter uncertainty determine the intervention opportunity. Test the proposed saving
+against a defensible counterfactual and the marginal cost of producing or transporting the water. [4]
+
+9 | Network analysis and benefit attribution
+
+Measure isolation and delay separately
+
+Represent the road network as a directed graph of links and junctions. Each link has normal time, closure
+status, observed flood depth, reopening timestamp and confidence. Identify alternative paths under the
+actual event, including walking connections and accessible crossings. An unreachable destination is a
+separate service failure, not a missing travel-time record. Assign isolated person-days their own indicator
+and apply any monetary value only with a stated valuation method.
+
+DRENIAK LIMITED / 30 NOVEMBER 2026              7
+DRENIAK DECODED / RESEARCH PAPER
+
+Illustrative disruption calculation                 Trips          Delay each          Total hours
+
+Main route users with a viable diversion            1,800          20 min              600
+
+Local route users who can still reach services      600            35 min              350
+
+Users with no viable path in the observation        250            Reported            250 isolated trips
+                                                                   separately
+window
+
+Total measurable delay on completed trips           2,400          Weighted mean 950
+                                                                   23.75 min
+
+The 950-hour result is computed as (1,800 × 20 + 600 × 35) ÷ 60. Reporting only the average delay would
+omit the 250 trips for which no route remained. Counting those trips in both delay and isolation would
+double count. In operational reporting, publish both the disruption measure and the denominator,
+including the proportion of planned trips with a viable path.
+
+A practical causal design
+
+Create a panel of comparable road links or service zones and capture pre-intervention event records across
+a wet season. Match a treated corridor to one with similar rainfall exposure and demand. For each event,
+use rainfall intensity and recent cumulative rainfall, planned work, traffic demand and day of week as
+covariates. Check that delays or closure rates moved similarly before intervention. Keep a record of changes
+to upstream drainage, traffic management or survey methods.
+
+Illustrative matched comparison                            Before  After               Change
+
+Treated corridor | closure hours per event                 12.0    7.5                 −4.5
+
+Comparable corridor | closure hours per event              11.0    9.5                 −1.5
+
+Estimated treatment difference                                                         −3.0
+
+The difference-in-differences illustration is (7.5 − 12.0) − (9.5 − 11.0) = −3.0 hours per event. It is an
+estimate conditional on a credible comparison, comparable events and no material spillover to the control.
+Report sample sizes and uncertainty, and keep closure duration separate from user delay. Where records
+are too sparse for statistical inference, publish a range of matched-event outcomes and treat the finding as
+provisional.
+
+10 | Alternatives and investment sequencing
+
+A capital appraisal needs alternatives that deliver a comparable service objective. In the original illustrative
+case, a sponsor can trial targeted maintenance, fund selective drainage and access works, or pursue wider
+reconstruction. The three alternatives below are hypothetical and mutually exclusive within the appraisal.
+They are modelled at the same eight-year horizon and 12% real discount rate with no residual value.
+
+Option                 Upfront USD              Hours saved Other benefits / OPEX per  NPV USD
+                                                                   yr
+Targeted maintenance   105,000                                                         +250,087
+Drainage and access    620,000                  9                52,000 / 14,000       -24,082
+Larger reconstruction  920,000                                                         -251,554
+                                                18               75,000 / 22,000
+
+                                                23               85,000 / 36,000
+
+DRENIAK LIMITED / 30 NOVEMBER 2026                  8
+DRENIAK DECODED / RESEARCH PAPER
+
+Figure 6. Economic NPV for the alternative measures. All values are scenario outputs.
+
+Under these inputs, targeted maintenance has the highest NPV. The result depends on recurring benefits
+being achievable for eight years at the stated annual cost. Maintenance access, labour availability,
+recurrence and disposal should all be checked. Excluding its USD 52,000 of other benefits leaves about
+negative USD 8,000 in NPV. That sensitivity is a reason to verify effects and recurrence before assuming a
+low-cost option can be replicated.
+
+The appraisal should also disclose service outcomes that a single monetary result can conceal. A
+reconstruction may be required where road isolation blocks emergency response or where an engineering
+assessment finds unacceptable risk. In that case, compare options that meet the required service or safety
+threshold first. Then use the cost-benefit and distributional evidence to rank the feasible options.
+
+Evidence required for a capital release
+
+Record annual benefits by claimant and evidentiary status. Keep avoided business costs, avoided public
+maintenance payments and retained operator receipts in distinct rows. Include the ramp period and
+threshold for revisiting the choice if benefits fall short. For a phased investment, attach the second-stage
+commitment to verified outcomes and show the year in which each capital draw occurs. A headline
+economic NPV has no bearing on cash available to service debt until that cash is separately demonstrated.
+
+11 | Implementation, limitations and sources
+
+Timing      Accountable team          Evidence for the next decision
+
+Days 1–30   Service owner and asset manager Validate asset, incident and exposure data. Agree
+                                                        definitions, thresholds and pilot scope.
+
+Days 31–60  Engineering, finance and  Rank options. Cost interventions and verify realistic
+            operations                customer or user benefits.
+
+Days 61–90  Programme sponsor and     Review early delivery, metric integrity and the plan to verify
+            assurance lead            outcomes after a full operating period.
+
+The cases use different definitions, dates and system boundaries. Published aggregates support diagnosis
+and benchmark questions. Forecast savings, transferability to a different network and impacts on economic
+growth require local data and a comparison design. The illustrative financial values and service method
+carry no claim of achieved client savings.
+
+DRENIAK LIMITED / 30 NOVEMBER 2026    9
+DRENIAK DECODED / RESEARCH PAPER
+
+Reproducibility and audit checks
+
+Check                               Acceptance test
+
+Source lineage                      Record publisher, indicator, extraction date, unit and whether value is
+                                    observed, target or assumption.
+
+Network reproducibility             Store link IDs, demand snapshots and routing rules. Re-run the closure
+                                    scenario with the same network version.
+
+Financial traceability              Tie capital to priced scope and recurring costs to an operating plan.
+                                    Recompute NPV after removing each uncertain benefit category.
+
+Distributional assurance            Publish delay and isolation separately. Provide results by area and user group
+                                    where sample size and privacy allow.
+
+A release decision should state the intervention to fund, the alternative rejected, the evidence that could
+reverse the ranking and the date of the next review. Where a benefit remains material and unverified, treat
+it as a sensitivity until an accountable owner supplies data. For a maintenance trial, the minimum record is
+the date, location, labour and equipment cost, event severity and the resulting passability or closure
+duration.
+
+References
+
+[1] Kenya Meteorological Department, State of the Climate in Kenya 2024
+[2] World Bank, Dakar Bus Rapid Transit Pilot Project results report, June 2025 indicator readings
+[3] World Bank, Kenya Urban Mobility Improvement Project, P176725
+[4] Environment Agency, Water resources 2025 to 2026, Figure 7
+[5] NTSB, Annual Report to Congress 2025, Key Bridge investigation and safety recommendations
+[6] World Bank, Greater Accra Resilient and Integrated Development Project, January 2026 implementation
+report
+
+DRENIAK LIMITED / 30 NOVEMBER 2026                   10
+
