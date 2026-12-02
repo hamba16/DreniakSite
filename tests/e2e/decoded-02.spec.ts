@@ -94,6 +94,6 @@ test('signup retains Issue 02 attribution through the existing form request', as
   await form.locator('input[type="email"]').fill('decoded-check@example.com');
   const checkbox=form.locator('input[type="checkbox"]');
   if(await checkbox.count()) await checkbox.check();
-  await form.locator('button[type="submit"]').click();
+  await form.getByRole('button', {name:'Subscribe to newsletter'}).click();
   await expect.poll(()=>body?.source).toBe('insights-infrastructure-intelligence');
 });

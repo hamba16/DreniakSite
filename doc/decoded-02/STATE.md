@@ -2,11 +2,13 @@
 - Branch: insights/decoded-02, based on the Issue 01 branch.
 - Step 1 complete: the two client PDFs and extracted text/annotation URLs are in doc/decoded-02/.
 - Existing authority: public/brand/decoded/RULES.md and Issue 01 components/styles.
-- Steps 2–5 implemented: weekly article, research paper, eight shared charts, listings, metadata, sitemap and signup attribution.
-- Six source references are linked from the extracted PDF annotations.
+- Steps 2–5 implemented: both article layers, eight charts, listings, metadata, sitemap, signup attribution and six PDF-linked sources.
 - Editorial decision block is removable with one flag; client approval remains pending.
 - Hero, thumbnail and Open Graph images exist; no dependencies were added.
-- Buttondown copy is blocked: the supplied brief ends at a placeholder for its missing email body.
-- Official Buttondown docs confirm POST /emails and Markdown body handling; no draft was pushed.
-- No production deployment, merge or push authorised.
-- Validation and commit pending.
+- Validation: typecheck, lint and build pass; unit suite 20/20.
+- Issue 02 browser checks: 12/12 pass across desktop/mobile, including no-JavaScript, hash, listing, signup, responsive and axe checks.
+- Full browser suite: 142 pass, 31 fail, 1 skipped; failures outside Issue 02 remain unverified.
+- Admin suite: 5 pass, 1 failed because supabase/migrations/20260912085000_admin_cms.sql is absent.
+- Buttondown work is blocked: supplied brief ends at a placeholder for the missing email body; no draft files or dry-run.
+- Official API schema confirms POST /emails; requests must explicitly set status=draft to avoid sending.
+- No production deployment, merge or push.

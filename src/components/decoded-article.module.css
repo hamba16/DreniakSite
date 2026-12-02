@@ -603,6 +603,16 @@
 }
 
 .sourceBacklinks a {
+  display: inline-flex;
+  min-width: 24px;
+  min-height: 24px;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  box-sizing: border-box;
+}
+
+.sourceBacklinks a {
   color: #991923 !important;
   font-weight: 700;
   text-decoration: none !important;
@@ -618,6 +628,14 @@
 
 .newsletter :global(.newsletter) {
   margin: 0;
+}
+
+.newsletter :global(.newsletter > p) {
+  color: #333;
+}
+
+.newsletter :global(.newsletter .fine-print) {
+  color: #333;
 }
 
 .nextInSeries {

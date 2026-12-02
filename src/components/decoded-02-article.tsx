@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { Fragment } from 'react';
 import { Newsletter } from './forms';
 import { Breadcrumb } from './shared';
 import { DecodedChoiceAnchor } from './decoded-choice-anchor';
@@ -119,8 +118,8 @@ export function Decoded02Article() {
         <header className={issue.plate}><Image src="/brand/logo-light.svg" alt="Dreniak Limited" width={300} height={56} /><h2>Infrastructure intelligence and growth</h2><p>{decoded02.subtitle}</p><p>Research paper | Dreniak Limited | 30 November 2026</p></header>
         <Blocks blocks={researchBlocks} prefix="research" />
       </section>
-      <section id="sources" className={`${styles.section} ${styles.sources}`}><h2>Sources</h2><ol>{decoded02Sources.map(source => <li id={`source-${source.id}`} key={source.id}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.text}</a><span> </span>{sourceBacklinks(source.id).map((id, i) => <Fragment key={id}><a href={`#${id}`} aria-label={`Back to source ${source.id} citation ${i+1}`}>↩{i+1}</a>{' '}</Fragment>)}</li>)}</ol></section>
-      <section className={styles.section}><h2>Keep the conversation going</h2><Newsletter source={decoded02.signupSource} description="Get Dreniak Decoded in your inbox, once a month." /></section>
+      <section id="sources" className={`${styles.section} ${styles.sources}`}><h2>Sources</h2><ol>{decoded02Sources.map(source => <li id={`source-${source.id}`} key={source.id}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.text}</a><span> </span><span className={styles.sourceBacklinks}>{sourceBacklinks(source.id).map((id, i) => <a key={id} href={`#${id}`} aria-label={`Back to source ${source.id} citation ${i+1}`}>↩{i+1}</a>)}</span></li>)}</ol></section>
+      <section className={`${styles.section} ${styles.newsletter}`}><h2>Keep the conversation going</h2><Newsletter source={decoded02.signupSource} description="Get Dreniak Decoded in your inbox, once a month." /></section>
       <nav className={styles.nextInSeries} aria-label="Dreniak Decoded series"><Link href="/asset-management/insights/after-the-connection-africa-electricity">Previously: Issue 01 — After the connection</Link></nav>
     </article><DecodedChoiceAnchor />
   </main>;
