@@ -1,0 +1,1000 @@
+{
+  "weekly": [
+    {
+      "type": "paragraph",
+      "text": "A business can sit beside a paved road and still be unable to promise a delivery date when the route floods. A household can live beside a rail corridor and still face a costly journey to work. A water utility can record a leak repaired while customers continue to experience low pressure. Each is a case of an asset existing while the service people need remains unreliable or difficult to reach."
+    },
+    {
+      "type": "paragraph",
+      "text": "Infrastructure intelligence is the ability to connect an asset’s condition and operating history to the services it supports, the people who depend on those services and the decisions an organisation can fund. It begins when an operator can answer a practical question with evidence. Which failure costs customers the most? Where does the next investment unlock useful capacity? Did a repair improve service for the people it was intended to reach?"
+    },
+    {
+      "type": "chart",
+      "name": "DecisionProcess",
+      "caption": "Figure 1. Dreniak’s proposed decision process. Each stage produces a record that can be checked."
+    },
+    {
+      "type": "heading",
+      "text": "The question for this week",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "If your board could fund one intervention in the next quarter, could it explain who would benefit, how much interruption or delay would be avoided, and how it would verify that benefit? A credible answer links the maintenance record to a service measure, a budget and a named decision owner."
+    },
+    {
+      "type": "heading",
+      "text": "When a road closure becomes a city problem",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Kenya Meteorological Department identifies Mathare, Kibera and Mukuru among the Nairobi settlements hardest hit during the April 2024 flooding. The immediate impact included displacement. For infrastructure planners, the case raises a second question: what happens to access to work, healthcare and markets when routes near those areas become difficult to use? Measuring that effect requires records of road passability and journey conditions alongside flood exposure. [1]"
+    },
+    {
+      "type": "paragraph",
+      "text": "Greater Accra offers another lens. The World Bank’s January 2026 implementation report recorded Odaw Channel dredging at 50% completion. A delivery milestone tells a sponsor how works are progressing. To see what residents gain, connect drainage condition and rainfall to observed flood depths, closure duration and access to essential services. [6]"
+    },
+    {
+      "type": "chart",
+      "name": "BarPair",
+      "caption": "Figure 2. Dakar: average peak in-vehicle time on the specified Guédiawaye–Petersen trip. Source: World Bank [2]."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Dakar the World Bank recorded a fall from 95 minutes at the 2017 baseline to 45 minutes in June 2025 for the defined peak in-vehicle trip. That observed indicator tells us about a particular trip and period. The next question is how much of the time gained remains once walking, waiting, transfers and fares are considered. [2]"
+    },
+    {
+      "type": "heading",
+      "text": "Three readings from Dakar",
+      "level": 2
+    },
+    {
+      "type": "chart",
+      "name": "SmallMultiples",
+      "caption": "Figure 4. Values use three different units and are paired by indicator. Closing targets are planned values, not June 2026 observations. Source: World Bank [2]."
+    },
+    {
+      "type": "paragraph",
+      "text": "The reported peak trip reached the 45-minute target level by June 2025. At the same date average weekday ridership was 60,000, or 60% of the closing target. Satisfaction among female public transport users stood at 66% against an 80% closing target. The 14-percentage-point gap is a prompt to investigate why the experience of some users may differ from what the headline travel-time indicator suggests. Obtain the survey instrument, response rates and the attributes covered before deciding whether to spend on station access, safety, service or information."
+    },
+    {
+      "type": "heading",
+      "text": "Who gains when a corridor works?",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "A transport asset creates value by changing the set of places people can reach at a cost and time they can afford. Reliability matters to workers paid by the shift, businesses planning deliveries and people travelling for care. A corridor can improve average travel time while particular neighbourhoods see little improvement because the first or last part of the trip remains difficult."
+    },
+    {
+      "type": "paragraph",
+      "text": "The World Bank’s Kenya Urban Mobility Improvement Project profile describes an objective of improving access to job opportunities along the Nairobi Central Station–Thika rail corridor. The project profile is evidence of that objective. The results test would compare door-to-door trips, fares, journey variability and reachable jobs before and after the intervention, including for people making transfers or travelling outside peak hours. [3]"
+    },
+    {
+      "type": "heading",
+      "text": "From asset condition to service exposure",
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "The US National Transportation Safety Board’s Key Bridge work shows how risk can change when the environment around an asset changes. Its assessment considered bridge design, pier protection and vessel traffic. The board also identified 68 other bridges meeting its stated criteria whose vulnerability under recent traffic had not been assessed. The finding identifies where to investigate. Each bridge requires its own analysis. [5]"
+    },
+    {
+      "type": "table",
+      "caption": "From asset condition to service exposure",
+      "headers": [
+        "What the organisation records",
+        "What the decision also needs"
+      ],
+      "rows": [
+        [
+          "Bridge condition and inspection date",
+          "Traffic exposure, alternative routes, emergency access and users affected by closure."
+        ],
+        [
+          "Train speed and punctuality",
+          "Door-to-door time, fare, transfers and jobs or services reachable."
+        ],
+        [
+          "Work orders closed on time",
+          "Changes in event recurrence, service restoration and customer disruption."
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "paragraph",
+      "text": "A useful portfolio review asks who loses service, what alternatives they have, and how quickly recovery can begin. This shifts the discussion from the cost of a component to the consequence of losing its function."
+    },
+    {
+      "type": "heading",
+      "text": "What the numbers can prove",
+      "level": 2
+    },
+    {
+      "type": "label",
+      "text": "Illustrative investment scenario"
+    },
+    {
+      "type": "paragraph",
+      "text": "Consider an illustrative drainage and road-access intervention that reduces annual delay from 36 to 18 hours for 160 businesses and 1,200 households. If all users in each group experience that change, it avoids 2,880 business delay hours and 21,600 household delay hours per year. These are separately measured impacts. The hours become money only after defensible values are attached to them."
+    },
+    {
+      "type": "table",
+      "caption": "Illustrative annual inputs",
+      "headers": [
+        "Illustrative input",
+        "Annual value"
+      ],
+      "rows": [
+        [
+          "Business continuity, 2,880 hours × USD 12",
+          "USD 34,560"
+        ],
+        [
+          "Household continuity, 21,600 hours × USD 1.50",
+          "USD 32,400"
+        ],
+        [
+          "Other independently verified benefits assumed in the example",
+          "USD 75,000"
+        ],
+        [
+          "Additional annual operating cost",
+          "(USD 22,000)"
+        ],
+        [
+          "Annual net economic benefit",
+          "USD 119,960"
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "paragraph",
+      "text": "At USD 620,000 upfront, eight years and a 12% discount rate, the illustrative economic NPV is about negative USD 24,000. Exclude the USD 75,000 of other annual benefits and the NPV drops to about negative USD 397,000. A disciplined appraisal makes the largest benefit claims the first ones to verify."
+    },
+    {
+      "type": "chart",
+      "name": "NpvLine",
+      "caption": "Figure 3. Illustrative economic NPV sensitivity. The USD 75,000 annual benefit assumption is held fixed throughout."
+    },
+    {
+      "type": "paragraph",
+      "text": "Economic value to users and cash available to the operator answer different questions. The first helps compare public and social outcomes. The second determines whether the organisation can pay for delivery, maintenance and financing."
+    },
+    {
+      "type": "heading",
+      "text": "The budget implication",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Maintenance and capital investment compete for the same scarce cash. In a corridor with frequent local flooding, a maintenance trial can establish whether cleaning or restoring specific drainage assets keeps routes open. Record the crew cost, repeat blockages and journey delays. If benefits persist across comparable storms, the evidence can justify scaling that treatment. Where residual closures persist, use the same event records and route model to specify which permanent works should follow."
+    },
+    {
+      "type": "table",
+      "caption": "Measures during the maintenance trial",
+      "headers": [
+        "Measure during the trial",
+        "How it informs the next decision"
+      ],
+      "rows": [
+        [
+          "Closure hours per comparable storm",
+          "Shows whether the treatment keeps the corridor open during similar conditions."
+        ],
+        [
+          "Trips with no viable alternative",
+          "Identifies groups that remain cut off even when average travel time improves."
+        ],
+        [
+          "Recurring cost per year",
+          "Tests whether maintenance can be sustained and whether the benefit can justify a larger programme."
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "decision"
+    },
+    {
+      "type": "heading",
+      "text": "Where Dreniak comes in",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Dreniak starts with a decision the client needs to make, such as where to renew assets, how much capacity can be sold or what it takes to sustain a better level of service. We connect engineering, operations and finance records so each proposed action has a cost, an owner and a measure of success."
+    },
+    {
+      "type": "table",
+      "caption": "Client decisions, Dreniak work and evidence of delivery",
+      "headers": [
+        "Client decision",
+        "Dreniak work",
+        "Evidence of delivery"
+      ],
+      "rows": [
+        [
+          "Where should capital go?",
+          "Link condition, incident history and customer exposure. Compare repair, renewal and expansion.",
+          "A ranked investment list with evidence quality, costs and the reasons for each priority."
+        ],
+        [
+          "Can we serve more customers?",
+          "Test usable capacity, demand timing, service constraints and operating costs.",
+          "A measured capacity statement and a commercial model anchored to observed demand."
+        ],
+        [
+          "Did the work improve performance?",
+          "Agree a baseline and review results after delivery.",
+          "A benefits record with service outcomes, expenditure and sign-off by the accountable team."
+        ]
+      ],
+      "services": true
+    },
+    {
+      "type": "paragraph",
+      "text": "Organisational growth follows when decisions can be repeated with evidence. An operator can allocate capital across sites, a finance team can track the benefits it funds, and sales teams can make commitments based on capacity that operations can reliably deliver. The organisation learns from each decision through the same records used to make it."
+    },
+    {
+      "type": "heading",
+      "text": "A test for the next investment review",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Pick one service whose disruption matters to customers. Identify its most important assets and dependencies, the people with the fewest alternatives and the measures the organisation already trusts. Ask operations and finance to link one maintenance decision to a service outcome and a budget. Review what happened after the action and decide whether the evidence supports repeating it elsewhere."
+    },
+    {
+      "type": "heading",
+      "text": "This week’s discussion",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Which recurring disruption is already measured well enough to change a funding decision? Which important disruption is still invisible because the asset register, operating records and customer evidence are held by different teams?"
+    },
+    {
+      "type": "contact"
+    },
+    {
+      "type": "paragraph",
+      "text": "The accompanying Dreniak research paper documents the case comparisons, benefit calculations, sensitivity tests and verification methods in more detail."
+    },
+    {
+      "type": "researchLink"
+    }
+  ],
+  "research": [
+    {
+      "type": "heading",
+      "text": "Abstract",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Infrastructure intelligence links physical assets, operating events, service outcomes and capital decisions in a form that can be tested. This paper examines urban flood disruption in Kenya and Ghana, corridor accessibility in Kenya and Senegal, regulated water leakage in England and bridge vulnerability in the United States. The cases show why asset quantities and sector averages need to be interpreted alongside actual exposure, service alternatives and the organisation’s ability to respond. A worked transport reliability example distinguishes economic value from operator cash and shows how an apparently attractive intervention changes under different evidence assumptions."
+    },
+    {
+      "type": "table",
+      "caption": "Findings for decision-makers",
+      "headers": [
+        "Decision",
+        "Evidence required",
+        "Institutional result"
+      ],
+      "rows": [
+        [
+          "Protect continuity",
+          "Link interruption location, duration and cause to people and critical users.",
+          "Target maintenance at the largest service consequences."
+        ],
+        [
+          "Expand or improve capacity",
+          "Measure usable capacity, unmet demand and constraints outside the asset boundary.",
+          "Match investment to demand and protect operating cash."
+        ],
+        [
+          "Decide whether to replicate",
+          "Compare observed outcomes with an agreed baseline and record costs and uncertainties.",
+          "Use results from one project to improve subsequent allocations."
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "heading",
+      "text": "Scope and method",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "This is a comparative desk study using regulator, operator, development-finance and investigation publications available for this edition. Each case is interpreted within its reporting boundaries. The cross-country examples illustrate decisions and measurement methods, while project performance and causal impacts require more granular evidence. The numerical model is an original illustration with explicit assumptions and can be reproduced from the calculations in this paper."
+    },
+    {
+      "type": "heading",
+      "text": "1 | What intelligence adds to asset information",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "An inventory answers what the organisation owns and where it is. Condition records describe current physical state. Operating records explain how the asset behaves under load. Infrastructure intelligence links these records to a service geography, dependencies and decisions. This makes it possible to ask whether reducing failure on one component would materially improve the service or whether a dependency elsewhere would still constrain it."
+    },
+    {
+      "type": "chart",
+      "name": "DecisionProcess",
+      "caption": "Figure 1. Dreniak decision process and feedback from observed performance."
+    },
+    {
+      "type": "table",
+      "caption": "Records, minimum fields and decision use",
+      "headers": [
+        "Record",
+        "Minimum fields",
+        "Decision use"
+      ],
+      "rows": [
+        [
+          "Asset and dependency",
+          "Stable ID, location, owner, condition, parent and dependent systems.",
+          "Identify redundancy and assets that can interrupt several services."
+        ],
+        [
+          "Event and restoration",
+          "Start, end, cause confidence, affected boundary, actions and restoration time.",
+          "Rank repeated disruption and identify avoidable delay."
+        ],
+        [
+          "Service and access",
+          "Affected users, observed demand, alternatives, critical sites and geography.",
+          "Identify exposure hidden by system averages."
+        ],
+        [
+          "Spend and decision",
+          "Options, cost, owner, intervention date, baseline and verification method.",
+          "Trace whether a funded action led to a measurable change."
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "paragraph",
+      "text": "Link records through stable asset and event identifiers. Keep timestamps, source provenance and changes to definitions. Validate completeness before ranking assets. A site with modest recorded failure may simply have an underreported problem. Sample field records against system logs and retain confidence ratings for provisional estimates."
+    },
+    {
+      "type": "heading",
+      "text": "2 | People, distribution and economic growth",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "The economic effects of infrastructure reach beyond the organisation that operates it. A missed delivery can reduce a business’s margin and trigger spoilage or expensive substitute transport. A long or uncertain commute reduces the set of jobs a worker can realistically accept. A water outage shifts time and expense to households that may lack storage or another source. These effects depend on alternatives and timing as well as the duration of the disruption."
+    },
+    {
+      "type": "heading",
+      "text": "Measure the distribution of service outcomes",
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Report both average performance and how it varies by area and user group. A useful minimum includes the median, a high-delay or low-reliability percentile, and performance at critical sites. Compare households and enterprises separately. Use service-area data and representative sampling so less visible users can be included without publishing personally identifiable records."
+    },
+    {
+      "type": "table",
+      "caption": "Service outcomes by level",
+      "headers": [
+        "Level",
+        "Potential mechanism",
+        "Example outcome measure"
+      ],
+      "rows": [
+        [
+          "Households",
+          "Less time buying substitutes or rearranging work and care.",
+          "Interruption hours, time spent obtaining alternatives, spending on backup."
+        ],
+        [
+          "Enterprise",
+          "Fewer cancelled orders and missed production shifts.",
+          "Cancelled orders, downtime, unit cost and sales retained."
+        ],
+        [
+          "Society",
+          "Greater accessibility for places and people with fewer substitutes.",
+          "Jobs or essential services reachable by travel time and fare."
+        ],
+        [
+          "Economy",
+          "More reliable services can reduce the cost and risk of investment.",
+          "Capacity actually used, business activity and private investment over time."
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "heading",
+      "text": "Define the unit before comparing",
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Customer interruption hours equal the sum of interruption duration × distinct customers affected for each properly de-duplicated event. A customer-weighted annual duration divides those hours by the number of customers served. In a transport study, count jobs reachable within a time and fare threshold using a consistent schedule and route network. Test how the result changes if first-mile walking, waiting or transfer time is included."
+    },
+    {
+      "type": "paragraph",
+      "text": "Economic growth effects have several causes. Use a realistic comparison area or an interrupted time-series when the evidence supports it. Track simultaneous changes in prices, employment, demand and network coverage before attributing trends to an intervention."
+    },
+    {
+      "type": "heading",
+      "text": "3 | Flood disruption across urban networks",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Kenya Meteorological Department reports that heavier-than-usual long rains in 2024 caused severe flooding and that Mathare, Kibera and Mukuru were among the hardest-hit Nairobi settlements. A regional rainfall alert can direct preparedness. To decide which culvert, road link or drainage outfall should receive investment, the city also needs geocoded closure records, observed water levels and a map showing what users can still reach when a link fails. [1]"
+    },
+    {
+      "type": "paragraph",
+      "text": "Greater Accra shows the distinction between the work delivered and the outcome to verify. The World Bank’s January 2026 implementation report recorded Odaw Channel dredging at 50%. Record that as a delivery milestone. Evaluate the service outcome through comparable rainfall events, changes in channel obstruction, downstream effects, road closures and residential exposure. That evidence can guide whether to repeat, modify or supplement an intervention. [6]"
+    },
+    {
+      "type": "chart",
+      "name": "BarPair",
+      "caption": "Figure 2. Dakar: peak in-vehicle time for the Guédiawaye–Petersen trip. Source: World Bank [2]."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dakar’s reporting illustrates a measured transport outcome. The World Bank results report shows 95 minutes at baseline and 45 minutes by June 2025 on the defined peak in-vehicle trip. The same report records average weekday BRT ridership of 60,000 in June 2025. These are distinct indicators. The observed travel-time change describes a particular trip. Ridership counts measure usage. Assessing the benefit across a city calls for transfer, fare, walking and travel-time variability evidence. [2]"
+    },
+    {
+      "type": "heading",
+      "text": "4 | Roads, rail, water and changing exposure",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Kenya’s Nairobi–Thika corridor project profile explicitly connects mobility and access to jobs. A baseline should record door-to-door journeys, including walking, waiting, transfers and fares. Construct an accessibility measure by counting jobs reachable under the same time-and-cost limits for comparable periods and groups. If a corridor-level benefit fails to appear in selected neighbourhoods, isolate whether the constraint sits at the station access, service frequency, fare or transfer. [3]"
+    },
+    {
+      "type": "chart",
+      "name": "LeakageBars",
+      "caption": "Figure 3. Selected company values and the reported national average in the Environment Agency’s 2025–26 water resources analysis [4]."
+    },
+    {
+      "type": "paragraph",
+      "text": "Water leakage as a share of distribution input provides a useful sector measure, while decisions on water mains need district flow, pressure and repeat incident evidence. A high reported percentage warrants diagnosis. Prioritising works requires estimating how much leakage can actually be reduced, whether capacity is released in a constrained area, and what it costs to detect, repair and sustain that result. Company percentages depend on system boundaries and distribution inputs. [4]"
+    },
+    {
+      "type": "paragraph",
+      "text": "The NTSB’s Key Bridge assessment combined bridge geometry and protection with vessel and waterway characteristics. Its separate identification of 68 bridges meeting specified criteria with unassessed vulnerability under recent traffic shows the importance of refreshing exposure assumptions over an asset’s life. A comparable maintenance system should reopen a risk assessment when demand, operating environment or dependencies change materially. [5]"
+    },
+    {
+      "type": "heading",
+      "text": "5 | A reproducible investment calculation",
+      "level": 2
+    },
+    {
+      "type": "label",
+      "text": "Illustrative investment scenario"
+    },
+    {
+      "type": "paragraph",
+      "text": "Assume a drainage and road-access project costs USD 620,000 today. Over eight years it is expected to reduce annual travel delay by 18 hours for 160 businesses and 1,200 households. Values of USD 12 and USD 1.50 per user-hour are illustrative. The example assumes a further USD 75,000 per year of separable net benefits before the stated additional operating cost. That item is held as a high-priority verification requirement."
+    },
+    {
+      "type": "table",
+      "caption": "Illustrative investment inputs and calculations",
+      "headers": [
+        "Input or calculation",
+        "Annual value"
+      ],
+      "rows": [
+        [
+          "Business hours avoided = 18 × 160",
+          "2,880 business-hours"
+        ],
+        [
+          "Household hours avoided = 18 × 1,200",
+          "21,600 household-hours"
+        ],
+        [
+          "User benefit = 2,880 × 12 + 21,600 × 1.50",
+          "USD 66,960"
+        ],
+        [
+          "Other benefit assumption",
+          "USD 75,000"
+        ],
+        [
+          "Additional operating cost",
+          "USD 22,000"
+        ],
+        [
+          "Net economic benefit = 66,960 + 75,000 − 22,000",
+          "USD 119,960"
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "paragraph",
+      "text": "With eight year-end periods at 12%, the present-value annuity factor is 4.9676. Economic NPV = −620,000 + 119,960 × 4.9676 = −USD 24,082. At the same discount rate, break-even annual net economic benefit is USD 124,808. No residual value or growth is assumed."
+    },
+    {
+      "type": "paragraph",
+      "text": "Value business hours using measured cash or welfare loss that is relevant to the case. Adjust for output that can be recovered later, spare capacity and substitute service. Use an evidence-based household valuation instead of treating the illustrative price as a procurement benchmark. Subtract additional operating costs and check ownership of any benefit claimed before assigning it to the operator’s cash flow."
+    },
+    {
+      "type": "heading",
+      "text": "Financial and economic appraisals",
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "The economic model compares resource costs with benefits to users and the system. For the operator, build a separate financial model using collections, verified operating savings, operating payments and capital cash draws. Test working capital, debt service and reserve needs. A concession or public project can have a strong social case and still require a funding mechanism."
+    },
+    {
+      "type": "heading",
+      "text": "6 | Sensitivity and verification",
+      "level": 2
+    },
+    {
+      "type": "label",
+      "text": "Illustrative sensitivity scenario"
+    },
+    {
+      "type": "chart",
+      "name": "NpvLine",
+      "caption": "Figure 4. Economic NPV sensitivity to delay hours avoided. Other illustrative inputs are held fixed."
+    },
+    {
+      "type": "heading",
+      "text": "What changes the decision?",
+      "level": 3
+    },
+    {
+      "type": "table",
+      "caption": "Illustrative economic NPV sensitivity",
+      "headers": [
+        "Sensitivity",
+        "Economic NPV",
+        "Implication"
+      ],
+      "rows": [
+        [
+          "12 hours avoided",
+          "−USD 134,960",
+          "Evidence needed on delivered, persistent travel-time improvements."
+        ],
+        [
+          "18 hours avoided",
+          "−USD 24,082",
+          "Evidence needed on delivered, persistent travel-time improvements."
+        ],
+        [
+          "24 hours avoided",
+          "+USD 86,796",
+          "Evidence needed on delivered, persistent travel-time improvements."
+        ],
+        [
+          "18 hours, exclude other benefits",
+          "−USD 396,655",
+          "Verify the USD 75,000 separately and avoid overlapping benefits."
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "paragraph",
+      "text": "At the stated cost and other benefits, the break-even reduction is 19.30 hours per affected user annually. If actual users experience different reductions, replace the uniform estimate with event-by-event duration and affected counts. An illustrative result close to zero calls for testing cheaper alternatives, verifying the largest benefit and checking adverse scenarios before capital commitment."
+    },
+    {
+      "type": "heading",
+      "text": "Design the verification before delivery",
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Record baseline period and affected boundary, preserving incident and customer definitions. Compare pre- and post-intervention events over similar seasons and load conditions. Use a comparable untreated corridor where the comparison is credible. Document changes to other works and traffic patterns, and reconcile claimed cost savings to purchase records and received payments. Record results at an early operational review and again after a representative season."
+    },
+    {
+      "type": "heading",
+      "text": "7 | How Dreniak would deliver the work",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Dreniak begins with a decision to be made and a service outcome that can be observed. A sound engagement identifies the limits of the client’s current data, the people exposed to service failure and the alternative actions available within the budget. A proof of concept should run on a live asset group before it becomes an organisation-wide system."
+    },
+    {
+      "type": "table",
+      "caption": "Dreniak services, deliverables and proof",
+      "headers": [
+        "Service",
+        "Deliverable and proof"
+      ],
+      "rows": [
+        [
+          "Asset Intelligence & Strategy",
+          "A verified register and criticality assessment. Trace priority assets to inspections, failures, service areas and owners."
+        ],
+        [
+          "Lifecycle Engineering",
+          "Options for maintenance, repair and renewal. Check condition evidence, performance requirements and commissioning records."
+        ],
+        [
+          "Capital Planning & Investment",
+          "A staged programme with sensitivity, cash-flow and economic tests. Reconcile cost and cash assumptions with finance."
+        ],
+        [
+          "Digital Asset Management",
+          "GIS, asset and event records joined through stable IDs. Audit a sample from dashboard through work order to source record."
+        ],
+        [
+          "Risk & Resilience",
+          "Dependency map and response plan. Test restoration, backup and escalation through controlled exercises."
+        ],
+        [
+          "Infrastructure & Economic Strategy",
+          "Service access, customer and growth analysis. Validate target demand and outcomes with operating evidence."
+        ]
+      ],
+      "services": true
+    },
+    {
+      "type": "heading",
+      "text": "8 | Cross-case evidence audit",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "The strongest inference available differs by case. Dakar publishes realised indicator readings for a defined trip and documented ridership. Nairobi’s climate evidence identifies affected settlements and the mobility project sets objectives. Accra’s dredging figure tells the sponsor where construction stands. English leakage reporting measures a system output. A decision-maker should never pool these observations as though they were estimates of the same treatment effect."
+    },
+    {
+      "type": "chart",
+      "name": "SmallMultiples",
+      "caption": "Figure 5. Dakar results and closing targets by indicator. Scale units are shown per indicator. Source: World Bank [2]."
+    },
+    {
+      "type": "table",
+      "caption": "Cross-case evidence audit",
+      "headers": [
+        "Published comparison",
+        "Calculation",
+        "What the number supports",
+        "Next evidence"
+      ],
+      "rows": [
+        [
+          "Dakar in-vehicle time",
+          "95 → 45 min; −52.6%",
+          "A change on the defined peak trip.",
+          "Door-to-door times and a comparison route."
+        ],
+        [
+          "Dakar weekday rides",
+          "55k → 60k; +9.1%",
+          "Growth between Dec 2024 and Jun 2025 readings.",
+          "Seasonality, unique users and transfer records."
+        ],
+        [
+          "Dakar female satisfaction",
+          "66% vs 80%; −14 pp",
+          "Gap to closing target at Jun 2025.",
+          "Survey frame, margins of error and reasons."
+        ],
+        [
+          "Accra dredging",
+          "50% complete",
+          "Reported physical progress as at Jan 2026.",
+          "Comparable-event depths, closure hours and assets exposed."
+        ],
+        [
+          "England leakage",
+          "22.4% vs 18.6%; +3.8 pp",
+          "Thames Water vs reported national average.",
+          "Pressures, district balances, leakage volume and costs."
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "paragraph",
+      "text": "In Dakar the 50-minute difference is 50 ÷ 95 = 52.6% of baseline in-vehicle time. It should not be multiplied by total weekday boardings to estimate commuter welfare. The boardings span trips of different lengths, may include transfers and need not follow the measured segment. Estimate the benefit from origin–destination records and changes by time band. Multiply trips by the time saved in each comparable origin–destination cell, then apply validated time values by group. [2]"
+    },
+    {
+      "type": "label",
+      "text": "Illustrative water comparison"
+    },
+    {
+      "type": "paragraph",
+      "text": "Across the water observations, a 3.8-point difference on 100 million litres per day would correspond to 3.8 million litres per day if both systems had the same input and classification. That arithmetic is a teaching example. It is not the leakage that a specific company can recover. District minimum night flow, pressure, customer demand and meter uncertainty determine the intervention opportunity. Test the proposed saving against a defensible counterfactual and the marginal cost of producing or transporting the water. [4]"
+    },
+    {
+      "type": "heading",
+      "text": "9 | Network analysis and benefit attribution",
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "text": "Measure isolation and delay separately",
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Represent the road network as a directed graph of links and junctions. Each link has normal time, closure status, observed flood depth, reopening timestamp and confidence. Identify alternative paths under the actual event, including walking connections and accessible crossings. An unreachable destination is a separate service failure, not a missing travel-time record. Assign isolated person-days their own indicator and apply any monetary value only with a stated valuation method."
+    },
+    {
+      "type": "table",
+      "caption": "Illustrative disruption calculation",
+      "headers": [
+        "Illustrative disruption calculation",
+        "Trips",
+        "Delay each",
+        "Total hours"
+      ],
+      "rows": [
+        [
+          "Main route users with a viable diversion",
+          "1,800",
+          "20 min",
+          "600"
+        ],
+        [
+          "Local route users who can still reach services",
+          "600",
+          "35 min",
+          "350"
+        ],
+        [
+          "Users with no viable path in the observation window",
+          "250",
+          "Reported separately",
+          "250 isolated trips"
+        ],
+        [
+          "Total measurable delay on completed trips",
+          "2,400",
+          "Weighted mean 23.75 min",
+          "950"
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "chart",
+      "name": "DisruptionFlow",
+      "caption": "Illustrative disruption calculation: delay and isolation are reported separately."
+    },
+    {
+      "type": "paragraph",
+      "text": "The 950-hour result is computed as (1,800 × 20 + 600 × 35) ÷ 60. Reporting only the average delay would omit the 250 trips for which no route remained. Counting those trips in both delay and isolation would double count. In operational reporting, publish both the disruption measure and the denominator, including the proportion of planned trips with a viable path."
+    },
+    {
+      "type": "heading",
+      "text": "A practical causal design",
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Create a panel of comparable road links or service zones and capture pre-intervention event records across a wet season. Match a treated corridor to one with similar rainfall exposure and demand. For each event, use rainfall intensity and recent cumulative rainfall, planned work, traffic demand and day of week as covariates. Check that delays or closure rates moved similarly before intervention. Keep a record of changes to upstream drainage, traffic management or survey methods."
+    },
+    {
+      "type": "table",
+      "caption": "Illustrative matched comparison",
+      "headers": [
+        "Illustrative matched comparison",
+        "Before",
+        "After",
+        "Change"
+      ],
+      "rows": [
+        [
+          "Treated corridor | closure hours per event",
+          "12.0",
+          "7.5",
+          "−4.5"
+        ],
+        [
+          "Comparable corridor | closure hours per event",
+          "11.0",
+          "9.5",
+          "−1.5"
+        ],
+        [
+          "Estimated treatment difference",
+          "",
+          "",
+          "−3.0"
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "chart",
+      "name": "DidMini",
+      "caption": "Illustrative difference-in-differences: closure hours per event."
+    },
+    {
+      "type": "paragraph",
+      "text": "The difference-in-differences illustration is (7.5 − 12.0) − (9.5 − 11.0) = −3.0 hours per event. It is an estimate conditional on a credible comparison, comparable events and no material spillover to the control. Report sample sizes and uncertainty, and keep closure duration separate from user delay. Where records are too sparse for statistical inference, publish a range of matched-event outcomes and treat the finding as provisional."
+    },
+    {
+      "type": "heading",
+      "text": "10 | Alternatives and investment sequencing",
+      "level": 2
+    },
+    {
+      "type": "label",
+      "text": "Illustrative alternatives scenario"
+    },
+    {
+      "type": "paragraph",
+      "text": "A capital appraisal needs alternatives that deliver a comparable service objective. In the original illustrative case, a sponsor can trial targeted maintenance, fund selective drainage and access works, or pursue wider reconstruction. The three alternatives below are hypothetical and mutually exclusive within the appraisal. They are modelled at the same eight-year horizon and 12% real discount rate with no residual value."
+    },
+    {
+      "type": "table",
+      "caption": "Illustrative investment alternatives",
+      "headers": [
+        "Option",
+        "Upfront USD",
+        "Hours saved",
+        "Other benefits / OPEX per yr",
+        "NPV USD"
+      ],
+      "rows": [
+        [
+          "Targeted maintenance",
+          "105,000",
+          "9",
+          "52,000 / 14,000",
+          "+250,087"
+        ],
+        [
+          "Drainage and access",
+          "620,000",
+          "18",
+          "75,000 / 22,000",
+          "-24,082"
+        ],
+        [
+          "Larger reconstruction",
+          "920,000",
+          "23",
+          "85,000 / 36,000",
+          "-251,554"
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "chart",
+      "name": "OptionsBars",
+      "caption": "Figure 6. Economic NPV for the alternative measures. All values are scenario outputs."
+    },
+    {
+      "type": "paragraph",
+      "text": "Under these inputs, targeted maintenance has the highest NPV. The result depends on recurring benefits being achievable for eight years at the stated annual cost. Maintenance access, labour availability, recurrence and disposal should all be checked. Excluding its USD 52,000 of other benefits leaves about negative USD 8,000 in NPV. That sensitivity is a reason to verify effects and recurrence before assuming a low-cost option can be replicated."
+    },
+    {
+      "type": "paragraph",
+      "text": "The appraisal should also disclose service outcomes that a single monetary result can conceal. A reconstruction may be required where road isolation blocks emergency response or where an engineering assessment finds unacceptable risk. In that case, compare options that meet the required service or safety threshold first. Then use the cost-benefit and distributional evidence to rank the feasible options."
+    },
+    {
+      "type": "heading",
+      "text": "Evidence required for a capital release",
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Record annual benefits by claimant and evidentiary status. Keep avoided business costs, avoided public maintenance payments and retained operator receipts in distinct rows. Include the ramp period and threshold for revisiting the choice if benefits fall short. For a phased investment, attach the second-stage commitment to verified outcomes and show the year in which each capital draw occurs. A headline economic NPV has no bearing on cash available to service debt until that cash is separately demonstrated."
+    },
+    {
+      "type": "heading",
+      "text": "11 | Implementation, limitations and sources",
+      "level": 2
+    },
+    {
+      "type": "table",
+      "caption": "Implementation and accountable teams",
+      "headers": [
+        "Timing",
+        "Accountable team",
+        "Evidence for the next decision"
+      ],
+      "rows": [
+        [
+          "Days 1–30",
+          "Service owner and asset manager",
+          "Validate asset, incident and exposure data. Agree definitions, thresholds and pilot scope."
+        ],
+        [
+          "Days 31–60",
+          "Engineering, finance and operations",
+          "Rank options. Cost interventions and verify realistic customer or user benefits."
+        ],
+        [
+          "Days 61–90",
+          "Programme sponsor and assurance lead",
+          "Review early delivery, metric integrity and the plan to verify outcomes after a full operating period."
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "paragraph",
+      "text": "The cases use different definitions, dates and system boundaries. Published aggregates support diagnosis and benchmark questions. Forecast savings, transferability to a different network and impacts on economic growth require local data and a comparison design. The illustrative financial values and service method carry no claim of achieved client savings."
+    },
+    {
+      "type": "heading",
+      "text": "Reproducibility and audit checks",
+      "level": 3
+    },
+    {
+      "type": "table",
+      "caption": "Reproducibility and audit checks",
+      "headers": [
+        "Check",
+        "Acceptance test"
+      ],
+      "rows": [
+        [
+          "Source lineage",
+          "Record publisher, indicator, extraction date, unit and whether value is observed, target or assumption."
+        ],
+        [
+          "Network reproducibility",
+          "Store link IDs, demand snapshots and routing rules. Re-run the closure scenario with the same network version."
+        ],
+        [
+          "Financial traceability",
+          "Tie capital to priced scope and recurring costs to an operating plan. Recompute NPV after removing each uncertain benefit category."
+        ],
+        [
+          "Distributional assurance",
+          "Publish delay and isolation separately. Provide results by area and user group where sample size and privacy allow."
+        ]
+      ],
+      "services": false
+    },
+    {
+      "type": "paragraph",
+      "text": "A release decision should state the intervention to fund, the alternative rejected, the evidence that could reverse the ranking and the date of the next review. Where a benefit remains material and unverified, treat it as a sensitivity until an accountable owner supplies data. For a maintenance trial, the minimum record is the date, location, labour and equipment cost, event severity and the resulting passability or closure duration."
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "text": "Kenya Meteorological Department, State of the Climate in Kenya 2024",
+      "url": "https://meteo.go.ke/documents/1353/State_of_the_Climate_Kenya_2024_v1.pdf"
+    },
+    {
+      "id": 2,
+      "text": "World Bank, Dakar Bus Rapid Transit Pilot Project results report, June 2025 indicator readings",
+      "url": "https://documents1.worldbank.org/curated/en/099100125171039446/pdf/P156186-09845e2c-8f26-4aeb-8553-d832bcfa7258.pdf"
+    },
+    {
+      "id": 3,
+      "text": "World Bank, Kenya Urban Mobility Improvement Project, P176725",
+      "url": "https://maps.worldbank.org/projects/wb/pid/P176725?status=active"
+    },
+    {
+      "id": 4,
+      "text": "Environment Agency, Water resources 2025 to 2026, Figure 7",
+      "url": "https://www.gov.uk/government/publications/water-resources-2025-2026-analysis-of-the-water-industrys-annual-water-resources-performance/water-resources-2025-to-2026-analysis-of-the-water-industrys-annual-water-resources-performance"
+    },
+    {
+      "id": 5,
+      "text": "NTSB, Annual Report to Congress 2025, Key Bridge investigation and safety recommendations",
+      "url": "https://www-s.ntsb.gov/about/reports/Documents/2025%20ARC%20Final%20Published.pdf"
+    },
+    {
+      "id": 6,
+      "text": "World Bank, Greater Accra Resilient and Integrated Development Project, January 2026 implementation report",
+      "url": "https://documents1.worldbank.org/curated/en/099012826042065272/pdf/P164330-c2966ff0-9346-4751-8d06-ca36c419c6bb.pdf"
+    }
+  ]
+}

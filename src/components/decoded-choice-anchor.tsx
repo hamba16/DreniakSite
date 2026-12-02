@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-const choiceIds = new Set(["if-you-chose-a", "if-you-chose-b"]);
+const choiceIds = new Set(["if-you-chose-a", "if-you-chose-b", "if-you-chose-c"]);
 
 export function DecodedChoiceAnchor() {
   useEffect(() => {
