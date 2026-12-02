@@ -7,4 +7,6 @@
 - Editorial decision block is removable with one flag; client approval remains pending.
 - Buttondown work excluded by user; no email files, API calls or draft script.
 - No deployment, merge or push authorised by this brief.
-- Validation pending.
+- Steps 2–5 complete: both layers, 16 source tables, 8 shared charts, both Insights listings, metadata, sitemap and signup source.
+- One generated illustration exported at hero/thumbnail/OG sizes; no new dependencies.
+- Validation pending; local only.
