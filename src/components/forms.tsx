@@ -176,7 +176,10 @@ export function Newsletter({
   source = "dreniak-website",
   description = "Read about infrastructure and the value it creates over time.",
 }: {
-  source?: "dreniak-website" | "insights-after-the-connection";
+  source?:
+    | "dreniak-website"
+    | "insights-after-the-connection"
+    | "insights-infrastructure-intelligence";
   description?: string;
 }) {
   const emailId = useId();

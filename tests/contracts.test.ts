@@ -64,6 +64,13 @@ test("enquiry validation prevents malformed emails, absent consent and short mes
       .success,
     false,
   );
+  assert.ok(
+    newsletterSchema.safeParse({
+      email: "review@example.com",
+      consent: true,
+      source: "insights-infrastructure-intelligence",
+    }).success,
+  );
 });
 test("request reader rejects cross-origin submissions, bad types, oversized bodies and malformed JSON", async () => {
   const req = (body: string, headers: Record<string, string> = {}) =>
